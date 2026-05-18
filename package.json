@@ -1,0 +1,19 @@
+{
+  "name": "maisonoffice-scraper",
+  "version": "1.0.0",
+  "description": "Scrape office building listings from maisonoffice.vn",
+  "main": "src/scrape.js",
+  "type": "module",
+  "scripts": {
+    "scrape": "node src/scrape.js",
+    "scrape:hcm": "node src/scrape.js --city=hcm",
+    "scrape:hanoi": "node src/scrape.js --city=hanoi",
+    "scrape:test": "node src/scrape.js --city=hcm --max-districts=1 --max-buildings=2",
+    "export:excel": "node src/export-excel.js"
+  },
+  "dependencies": {
+    "cheerio": "^1.0.0",
+    "exceljs": "^4.4.0",
+    "playwright": "^1.49.0"
+  }
+}
